@@ -2,7 +2,7 @@
 
 Krótka gra eksploracyjna 3D w przeglądarce: sześć krain i anioł na końcu.
 
-[Zagraj](https://nonahex-4.github.io/spanko/)
+https://nonahex-4.github.io/spanko/
 
 <img width="1278" height="720" alt="681c72bd-ae70-4641-b2ba-4b7e95df81ed" src="https://github.com/user-attachments/assets/17247a21-539b-4e56-a16f-08c038579eaf" />
 
