@@ -34,4 +34,4 @@ Otwórz `index.html` w przeglądarce z obsługą WebGL.
 
 ## Licencja
 
-(LICENSE): użycie, zmiany i udostępnianie tylko w celach niekomercyjnych.
+(LICENSE) użycie, zmiany i udostępnianie tylko w celach niekomercyjnych.
